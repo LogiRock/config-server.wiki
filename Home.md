@@ -12,6 +12,6 @@ Dejar este registro asegura que futuros desarrolladores, mantenedores o profesor
 ## Indice y Guias de Integracio
 A continuacion se detallan las guias tecnicas para comprender la arquitectura y conectar los distintos microservicios a este servidor central:
 
-[Guia de Integracion: Como vincular y levantar el Shipment Service localmente](https://github.com/LogiRock/config-server/wiki/docs/integracion-shipment-service.md)
+[Guia de Integracion: Como vincular y levantar el Shipment Service localmente](https://github.com/LogiRock/config-server/wiki/Guia-de-Integraci%C3%B3n:-Como-vincular-y-levantar-el-Shipment-Service-localmente.md)
 
 (Nota: A medida que se desarrollen nuevos microservicios, sus respectivas guias de integracion deberan ser añadidas a este indice).
